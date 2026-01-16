@@ -10,22 +10,9 @@
 		6DCDD15B2F02E06B001A603B /* I Tired Energy Pulse.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "I Tired Energy Pulse.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		FA3FCE6C2F17165D004EB705 /* Exceptions for "I Tired Energy Pulse" folder in "I Tired Energy Pulse" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				"I-Tired-Energy-Pulse-Info.plist",
-			);
-			target = 6DCDD15A2F02E06B001A603B /* I Tired Energy Pulse */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		6DCDD15D2F02E06B001A603B /* I Tired Energy Pulse */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				FA3FCE6C2F17165D004EB705 /* Exceptions for "I Tired Energy Pulse" folder in "I Tired Energy Pulse" target */,
-			);
 			path = "I Tired Energy Pulse";
 			sourceTree = "<group>";
 		};
@@ -280,7 +267,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.energypulse.tire;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -318,7 +305,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.energypulse.tire;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
